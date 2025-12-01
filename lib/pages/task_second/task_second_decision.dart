@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:get/get.dart';
 
-class TimeOutReload extends GetView<TaskPublicLogic> {
+class TaskSecondDecision extends GetView<TaskPublicLogic> {
 
   @override
   Widget build(BuildContext context) {
@@ -22,7 +22,7 @@ class TimeOutReload extends GetView<TaskPublicLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.ohpmis.value)),
+              url: WebUri.uri(Uri.parse(controller.pjqhezab.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

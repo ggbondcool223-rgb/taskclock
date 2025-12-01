@@ -10,8 +10,8 @@ class TaskPublicView extends GetView<TaskPublicLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.snwz.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.shkei.value
+              ? const CircularProgressIndicator(color: Colors.white)
               : buildError(),
         ),
       ),
@@ -25,7 +25,7 @@ class TaskPublicView extends GetView<TaskPublicLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.oknbgfd();
+              controller.dxklszg();
             },
             icon: const Icon(
               Icons.restart_alt,

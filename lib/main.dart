@@ -7,7 +7,10 @@ import 'package:task_list/pages/task_first/task_first_binding.dart';
 import 'package:task_list/pages/task_first/task_first_view.dart';
 import 'package:task_list/pages/task_main/task_main_binding.dart';
 import 'package:task_list/pages/task_main/task_main_view.dart';
+import 'package:task_list/pages/task_public/task_public_binding.dart';
+import 'package:task_list/pages/task_public/task_public_view.dart';
 import 'package:task_list/pages/task_second/task_second_binding.dart';
+import 'package:task_list/pages/task_second/task_second_decision.dart';
 import 'package:task_list/pages/task_second/task_second_view.dart';
 import 'package:task_list/pages/task_third/task_third_binding.dart';
 import 'package:task_list/pages/task_third/task_third_view.dart';
@@ -49,7 +52,7 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
       getPages: TaskClock,
-      initialRoute: '/taskMain',
+      initialRoute: '/',
       theme: ThemeData(
           useMaterial3: true,
           primaryColor: primaryColor,
@@ -73,8 +76,10 @@ class MyApp extends StatelessWidget {
   }
 }
 List<GetPage<dynamic>> TaskClock = [
+  GetPage(name: '/', page: () => TaskPublicView(), binding: TaskPublicBinding()),
   GetPage(name: '/taskMain', page: () => TaskMainPage(), binding: TaskMainBinding()),
   GetPage(name: '/taskFirst', page: () => TaskFirstPage(), binding: TaskFirstBinding()),
   GetPage(name: '/taskSecond', page: () => TaskSecondPage(), binding: TaskSecondBinding()),
+  GetPage(name: '/taskDecision', page: () => TaskSecondDecision()),
   GetPage(name: '/taskThird', page: () => TaskThirdPage(), binding: TaskThirdBinding()),
 ];
